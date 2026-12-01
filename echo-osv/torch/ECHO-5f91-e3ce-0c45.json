@@ -1,6 +1,7 @@
 {
   "id": "ECHO-5f91-e3ce-0c45",
-  "modified": "2026-09-30T11:25:15.038Z",
+  "modified": "2026-12-01T00:00:08.388Z",
+  "published": "2025-03-31T16:15:27.277Z",
   "upstream": [
     "CVE-2025-3001",
     "GHSA-qfhq-4f3w-5fph"
@@ -20,7 +21,7 @@
               "introduced": "0"
             },
             {
-              "fixed": "2.10.0"
+              "fixed": "2.9.1+echo.1"
             }
           ]
         }
