@@ -1,8 +1,10 @@
 {
   "id": "ECHO-4d24-7eb1-008c",
-  "modified": "2026-09-28T00:02:19.777Z",
+  "modified": "2026-12-04T00:00:09.359Z",
+  "published": "2026-07-21T21:32:40.000Z",
   "upstream": [
     "CVE-2026-56852",
+    "GO-2026-5970",
     "GHSA-jpjm-c3r5-q96r"
   ],
   "affected": [
@@ -20,7 +22,7 @@
               "introduced": "0"
             },
             {
-              "fixed": "0.39.0"
+              "fixed": "v0.23.0+echo.1"
             }
           ]
         }

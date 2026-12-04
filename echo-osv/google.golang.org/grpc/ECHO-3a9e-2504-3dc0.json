@@ -1,6 +1,7 @@
 {
   "id": "ECHO-3a9e-2504-3dc0",
-  "modified": "2026-09-28T00:01:36.579Z",
+  "modified": "2026-12-04T00:00:09.359Z",
+  "published": "2026-07-21T22:03:55.000Z",
   "upstream": [
     "GHSA-hrxh-6v49-42gf"
   ],
@@ -19,7 +20,7 @@
               "introduced": "0"
             },
             {
-              "fixed": "1.82.1"
+              "fixed": "v1.71.0+echo.1"
             }
           ]
         }
