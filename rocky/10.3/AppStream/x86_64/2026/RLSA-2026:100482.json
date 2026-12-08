@@ -5,22 +5,13 @@
     "date": "2026-11-21 12:06:29"
   },
   "updated": {
-    "date": "2026-12-04 06:07:48"
+    "date": "2026-12-04 19:03:41"
   },
   "severity": "Moderate",
   "description": "GStreamer is a streaming media framework based on graphs of filters which operate on media data. The gstreamer1-plugins-bad-free package contains a collection of plug-ins for GStreamer.\n\nSecurity Fix(es):\n\n* gst-plugins-bad: gst-plugins-bad: off-by-one write in MXF demuxer temporal offset table (CVE-2026-125707)\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.",
   "collections": [
     {
       "packages": [
-        {
-          "name": "gstreamer1-plugins-bad-free-libs",
-          "epoch": "0",
-          "version": "1.26.7",
-          "release": "9.el10_3.2",
-          "arch": "x86_64",
-          "src": "gstreamer1-plugins-bad-free-1.26.7-9.el10_3.2.src.rpm",
-          "filename": "gstreamer1-plugins-bad-free-libs-1.26.7-9.el10_3.2.x86_64.rpm"
-        },
         {
           "name": "gstreamer1-plugins-bad-free",
           "epoch": "0",
@@ -29,20 +20,20 @@
           "arch": "x86_64",
           "src": "gstreamer1-plugins-bad-free-1.26.7-9.el10_3.2.src.rpm",
           "filename": "gstreamer1-plugins-bad-free-1.26.7-9.el10_3.2.x86_64.rpm"
+        },
+        {
+          "name": "gstreamer1-plugins-bad-free-libs",
+          "epoch": "0",
+          "version": "1.26.7",
+          "release": "9.el10_3.2",
+          "arch": "x86_64",
+          "src": "gstreamer1-plugins-bad-free-1.26.7-9.el10_3.2.src.rpm",
+          "filename": "gstreamer1-plugins-bad-free-libs-1.26.7-9.el10_3.2.x86_64.rpm"
         }
       ]
     }
   ],
   "packages": [
-    {
-      "name": "gstreamer1-plugins-bad-free-libs",
-      "epoch": "0",
-      "version": "1.26.7",
-      "release": "9.el10_3.2",
-      "arch": "x86_64",
-      "src": "gstreamer1-plugins-bad-free-1.26.7-9.el10_3.2.src.rpm",
-      "filename": "gstreamer1-plugins-bad-free-libs-1.26.7-9.el10_3.2.x86_64.rpm"
-    },
     {
       "name": "gstreamer1-plugins-bad-free",
       "epoch": "0",
@@ -51,6 +42,15 @@
       "arch": "x86_64",
       "src": "gstreamer1-plugins-bad-free-1.26.7-9.el10_3.2.src.rpm",
       "filename": "gstreamer1-plugins-bad-free-1.26.7-9.el10_3.2.x86_64.rpm"
+    },
+    {
+      "name": "gstreamer1-plugins-bad-free-libs",
+      "epoch": "0",
+      "version": "1.26.7",
+      "release": "9.el10_3.2",
+      "arch": "x86_64",
+      "src": "gstreamer1-plugins-bad-free-1.26.7-9.el10_3.2.src.rpm",
+      "filename": "gstreamer1-plugins-bad-free-libs-1.26.7-9.el10_3.2.x86_64.rpm"
     }
   ],
   "references": [
