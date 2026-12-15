@@ -1,6 +1,7 @@
 {
   "id": "ECHO-ca6a-bea6-ea52",
-  "modified": "2026-10-15T00:00:36.794Z",
+  "modified": "2026-12-15T00:00:06.779Z",
+  "published": "2026-06-17T18:18:05.617Z",
   "upstream": [
     "CVE-2026-6734",
     "GHSA-hm92-r4w5-c3mj"
@@ -20,7 +21,7 @@
               "introduced": "7.23.0"
             },
             {
-              "fixed": "7.28.0"
+              "fixed": "7.25.0+echo.1"
             }
           ]
         }

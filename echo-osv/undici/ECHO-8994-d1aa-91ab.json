@@ -1,6 +1,7 @@
 {
   "id": "ECHO-8994-d1aa-91ab",
-  "modified": "2026-10-15T00:00:36.794Z",
+  "modified": "2026-12-15T00:00:06.779Z",
+  "published": "2026-06-17T18:18:06.050Z",
   "upstream": [
     "CVE-2026-9678",
     "GHSA-pr7r-676h-xcf6"
@@ -20,7 +21,7 @@
               "introduced": "7.0.0"
             },
             {
-              "fixed": "7.28.0"
+              "fixed": "7.25.0+echo.1"
             }
           ]
         }

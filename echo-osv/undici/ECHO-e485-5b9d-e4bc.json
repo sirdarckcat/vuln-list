@@ -1,6 +1,7 @@
 {
   "id": "ECHO-e485-5b9d-e4bc",
-  "modified": "2026-10-15T00:00:36.794Z",
+  "modified": "2026-12-15T00:00:06.779Z",
+  "published": "2026-09-04T17:17:02.227Z",
   "upstream": [
     "CVE-2026-84961",
     "GHSA-w293-vg96-wgc3"
@@ -20,7 +21,7 @@
               "introduced": "7.24.1"
             },
             {
-              "fixed": "7.29.1"
+              "fixed": "7.25.0+echo.1"
             }
           ]
         }
