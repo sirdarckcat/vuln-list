@@ -1,6 +1,7 @@
 {
   "id": "ECHO-e653-cb4c-55e4",
-  "modified": "2026-10-16T06:43:01.391Z",
+  "modified": "2026-12-17T00:00:06.710Z",
+  "published": "2026-10-13T16:17:20.713Z",
   "upstream": [
     "CVE-2026-49265",
     "GHSA-xpv3-w29h-x7cv"
@@ -20,7 +21,7 @@
               "introduced": "3.0.0"
             },
             {
-              "fixed": "4.0.0"
+              "fixed": "3.3.1+echo.1"
             }
           ]
         }
