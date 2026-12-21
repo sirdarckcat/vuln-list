@@ -1,13 +1,11 @@
 {
   "id": "ECHO-df47-6feb-99c5",
-  "modified": "2026-11-15T22:00:04.526Z",
+  "modified": "2026-12-21T00:00:09.171Z",
   "published": "2026-10-07T20:35:46.000Z",
-  "withdrawn": "2026-11-15T22:00:04.526Z",
   "upstream": [
     "CVE-2026-106449",
     "GHSA-343h-94h5-c4wr"
   ],
-  "summary": "Patches available from upstream sources",
   "affected": [
     {
       "package": {
@@ -21,6 +19,9 @@
           "events": [
             {
               "introduced": "0"
+            },
+            {
+              "fixed": "1.8.1+echo.3"
             }
           ]
         }
@@ -38,6 +39,9 @@
           "events": [
             {
               "introduced": "0"
+            },
+            {
+              "fixed": "1.8.1+echo.2"
             }
           ]
         }

@@ -1,8 +1,7 @@
 {
   "id": "ECHO-b86c-8b73-da39",
-  "modified": "2026-11-12T08:00:07.582Z",
+  "modified": "2026-12-21T00:00:09.171Z",
   "published": "2019-10-11T18:41:23.000Z",
-  "withdrawn": "2026-11-12T08:00:07.582Z",
   "upstream": [
     "CVE-2019-16869",
     "GHSA-p979-4mfw-53vg"
@@ -19,7 +18,85 @@
           "type": "ECOSYSTEM",
           "events": [
             {
+              "introduced": "3.3.0.Final"
+            },
+            {
+              "fixed": "3.10.6.Final+echo.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Echo:Maven",
+        "name": "io.netty:netty-codec-http",
+        "purl": "pkg:maven/io.netty/netty-codec-http"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0.Beta1"
+            },
+            {
+              "fixed": "4.0.34.Final+echo.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
               "introduced": "0"
+            },
+            {
+              "fixed": "4.0.34.Final+echo.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.3.0.Final"
+            },
+            {
+              "fixed": "4.0.34.Final+echo.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.1.13.Final"
+            },
+            {
+              "fixed": "4.1.13.Final+echo.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.1.17.Final"
+            },
+            {
+              "fixed": "4.1.17.Final+echo.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.1.36.Final"
+            },
+            {
+              "fixed": "4.1.36.Final+echo.1"
             }
           ]
         }
