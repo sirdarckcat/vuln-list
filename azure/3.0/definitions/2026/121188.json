@@ -3,7 +3,7 @@
   "ID": "oval:com.microsoft.azurelinux:def:121188",
   "Version": "0",
   "Metadata": {
-    "Title": "CVE-2026-146709 affecting package librelp for versions less than 1.14.0-1",
+    "Title": "CVE-2026-146709 affecting package librelp for versions less than 1.14.0-2",
     "Affected": {
       "Family": "unix",
       "Platform": "Azure Linux"
@@ -14,16 +14,16 @@
       "Source": "CVE"
     },
     "Patchable": "true",
-    "AdvisoryDate": "2026-12-16T11:47:45Z",
+    "AdvisoryDate": "2026-12-23T19:13:42Z",
     "AdvisoryID": "121188",
     "Severity": "High",
-    "Description": "CVE-2026-146709 affecting package librelp for versions less than 1.14.0-1. An upgraded version of the package is available that resolves this issue."
+    "Description": "CVE-2026-146709 affecting package librelp for versions less than 1.14.0-2. A patched version of the package is available."
   },
   "Criteria": {
     "Operator": "AND",
     "Criterion": [
       {
-        "Comment": "Package librelp is earlier than 1.14.0-1, affected by CVE-2026-146709",
+        "Comment": "Package librelp is earlier than 1.14.0-2, affected by CVE-2026-146709",
         "TestRef": "oval:com.microsoft.azurelinux:tst:121188000"
       }
     ]
