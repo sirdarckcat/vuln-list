@@ -1,0 +1,41 @@
+{
+  "id": "ECHO-e536-c6d0-c60b",
+  "modified": "2026-12-29T00:00:09.132Z",
+  "published": "2026-10-05T22:53:54.000Z",
+  "upstream": [
+    "CVE-2026-104844",
+    "GHSA-rj75-hqrm-r3gf"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Echo:npm",
+        "name": "@vue/compiler-sfc",
+        "purl": "pkg:npm/%40vue/compiler-sfc"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.5.47+echo.1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://advisory.echohq.com/cve/CVE-2026-104844"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/advisories/GHSA-rj75-hqrm-r3gf"
+    }
+  ]
+}
