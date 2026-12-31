@@ -1,8 +1,7 @@
 {
   "id": "ECHO-4efd-f0e1-ea28",
-  "modified": "2026-11-12T08:00:07.582Z",
+  "modified": "2026-12-31T00:00:09.520Z",
   "published": "2024-01-03T22:04:08.000Z",
-  "withdrawn": "2026-11-12T08:00:07.582Z",
   "upstream": [
     "CVE-2024-21634",
     "GHSA-264p-99wq-f4j6"
@@ -20,6 +19,9 @@
           "events": [
             {
               "introduced": "0"
+            },
+            {
+              "fixed": "1.0.2+echo.1"
             }
           ]
         }
